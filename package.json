@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev":"nodemon --config nodemon.json src/app.ts"
+    "dev": "node init && nodemon --config nodemon.json src/app.ts"
   },
   "devDependencies": {
     "@types/bcrypt": "^5.0.0",
@@ -33,6 +33,7 @@
     "lodash": "^4.17.21",
     "mongoose": "^5.12.11",
     "nanoid": "^3.1.23",
+    "node-fetch": "^3.3.2",
     "pino": "^6.11.3",
     "pino-pretty": "^5.0.0",
     "yup": "^0.32.9"
